@@ -1,0 +1,15 @@
+{
+  "files.associations": {
+    ".clang-tidy": "yaml",
+    "*.defaults": "properties",
+    "*.log-viewer": "log",
+    "doxyfile": "properties",
+    "*.jinja": "jinja",
+    "*.log.*": "log",
+    "*.log": "log",
+    "cstdio": "cpp",
+    "wiringpispi.h": "c",
+    "wiringpi.h": "c",
+    "filesystem": "cpp"
+  }
+}
